@@ -1,6 +1,6 @@
 {% set name = "mps-motion" %}
 {% set name_underscore = "mps_motion" %}
-{% set version = "0.5.1" %}
+{% set version = "0.6.0" %}
 
 package:
   name: "{{ name|lower }}"
@@ -8,7 +8,7 @@ package:
 
 source:
   url: "https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name_underscore }}-{{ version }}.tar.gz"
-  sha256: 016b9936a60275fc7a9cfbe6897fcb8bb159c0f3388edf46facae397c1df55c3
+  sha256: c15d96dd748a53cacac30eef648cbab324f3e1c5069bd98f6d6c7507b57f1e23
 
 build:
   number: 0
